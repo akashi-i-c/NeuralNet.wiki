@@ -1,4 +1,4 @@
-Welcome to the NeuralNet wiki!
+﻿Welcome to the NeuralNet wiki!
 
 絶賛勉強中につき不完全ですが、勉強の記録、成果として公開しておきます。
 # Xorlearner.c
@@ -8,4 +8,4 @@ and回路を学習させるのはできていた(単純なパーセプトロン)
 # 2inlearner.c
 xor回路の学習、および簡単なニューラルネットワークができたので、２入力ならどんな出力(教師側)でも
 学習ができるように少しだけ改良してみました。
-![](wiki/2inleaner.PNG)
+![](wiki/2inlearner.PNG)
